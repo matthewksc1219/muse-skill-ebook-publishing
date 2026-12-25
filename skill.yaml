@@ -1,0 +1,5 @@
+name: ebook_publishing
+title: 電子書出版 Ebook Publishing
+description: 電子書出版全流程：書名封面封底、EPUB 3 製作驗證、ISBN 版權頁、平台上架版稅、定價套裝、更新版政策；適用於課程書、教材同工具書出版出售。
+category: Publishing
+include_in_prompt: true
